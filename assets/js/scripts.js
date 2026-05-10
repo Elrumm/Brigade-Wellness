@@ -60,18 +60,30 @@ if (slider && track && cards.length && prevBtn && nextBtn) {
     });
   }
 
-  prevBtn.addEventListener('click', () => {
+  function goPrev() {
     if (activeIndex > minIndex) {
       activeIndex -= 1;
       update();
     }
-  });
+  }
 
-  nextBtn.addEventListener('click', () => {
+  function goNext() {
     if (activeIndex < maxIndex) {
       activeIndex += 1;
       update();
     }
+  }
+
+  prevBtn.addEventListener('click', goPrev);
+  nextBtn.addEventListener('click', goNext);
+
+  prevBtn.addEventListener('touchend', (e) => {
+    e.preventDefault();
+    goPrev();
+  });
+  nextBtn.addEventListener('touchend', (e) => {
+    e.preventDefault();
+    goNext();
   });
 
   window.addEventListener('resize', update);

@@ -1296,6 +1296,8 @@ section[id] {
   justify-content: center;
   cursor: pointer;
   transition: opacity 0.15s ease;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .solutions__btn img {
@@ -1310,6 +1312,32 @@ section[id] {
 .solutions__btn:disabled {
   opacity: 0.5;
   cursor: default;
+}
+
+@media (max-width: 744px) {
+  .solutions {
+    font-size: calc(
+      12.5 * 1px +
+        (16 - 12.5) *
+        ((100vw - 360 * 1px) / (744 - 360))
+    );
+  }
+}
+
+@media (max-width: 360px) {
+  .solutions {
+    font-size: 12.5px;
+  }
+
+  .solutions__btn {
+    width: 3.2em;
+    height: 3.2em;
+  }
+
+  .solutions__btn img {
+    width: 1.28em;
+    height: 1.28em;
+  }
 }
 
 .proof {
