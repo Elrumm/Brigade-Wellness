@@ -75,18 +75,18 @@ h6 {
   --font-heading: "Inter Tight", sans-serif;
   --font-body: "Archivo", sans-serif;
 
-  --container-offset: 58px;
+  --container-offset: 3.625em;
 
-  --header-height: 70px;
+  --header-height: 4.375em;
 
   --radius-hero: 1.67em;
   --radius-card: 1.5em;
   --radius-brand-card: 1.38em;
   --radius-pill: 3.3em;
 
-  --desktop-font-size-min: 14;
+  --desktop-font-size-min: 8.5;
   --desktop-font-size-max: 16;
-  --bp-desktop-min: 1280;
+  --bp-desktop-min: 744;
   --bp-desktop-max: 1440;
 }
 
@@ -95,13 +95,15 @@ html {
   scroll-padding-top: calc(var(--header-height) + 2em);
 }
 
-@media screen and (min-width: 1280px) {
+@media screen and (min-width: 744px) {
   html {
     font-size: calc(
       var(--desktop-font-size-min) * 1px +
         (var(--desktop-font-size-max) - var(--desktop-font-size-min)) *
-        ((100vw - var(--bp-desktop-min) * 1px) /
-          (var(--bp-desktop-max) - var(--bp-desktop-min)))
+        (
+          (100vw - var(--bp-desktop-min) * 1px) /
+            (var(--bp-desktop-max) - var(--bp-desktop-min))
+        )
     );
   }
 }
@@ -117,6 +119,7 @@ body {
   font-size: 1rem;
   color: var(--color-black);
   background-color: var(--color-gray-25);
+  overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -156,7 +159,6 @@ section[id] {
   display: block;
   width: 100%;
   height: 100%;
-  
 }
 
 .header__nav {
@@ -327,7 +329,7 @@ section[id] {
   width: 2em;
   height: 2em;
   flex-shrink: 0;
-  
+
   justify-self: start;
 }
 
@@ -513,7 +515,6 @@ section[id] {
 
 .trust__logo {
   display: block;
-  
 }
 
 .trust__logo--thorne {
@@ -672,7 +673,6 @@ section[id] {
 .sol-card__visual--certificate img {
   width: 10em;
   height: auto;
-  
 }
 
 .sol-card__visual--person img {
@@ -693,7 +693,7 @@ section[id] {
 .sol-card__visual--bottle .sol-card__bottle {
   width: 16em;
   height: 16em;
-  
+
   transform: translateY(1.25em);
 }
 
@@ -701,7 +701,6 @@ section[id] {
   width: 18em;
   aspect-ratio: 288 / 189;
   height: auto;
-  
 }
 
 .sol-card__visual--world {
@@ -711,7 +710,7 @@ section[id] {
 .sol-card__visual--world img {
   width: auto;
   height: 100%;
-  
+
   position: absolute;
   left: 45%;
   top: 50%;
@@ -728,7 +727,7 @@ section[id] {
   position: absolute;
   width: 10em;
   height: 10em;
-  
+
   top: 58%;
   left: 50%;
   transform: translate(-50%, -50%);
@@ -1142,7 +1141,7 @@ section[id] {
 .why-card__map img {
   width: 100%;
   height: 100%;
-  
+
   display: block;
 }
 
@@ -1163,7 +1162,6 @@ section[id] {
   width: 100%;
   height: auto;
   display: block;
-  
 }
 
 .why-card--brands {
@@ -1239,7 +1237,6 @@ section[id] {
 
 .why-card__logo {
   display: block;
-  
 }
 
 .why-card__logo--thorne {
@@ -1454,7 +1451,7 @@ section[id] {
   left: 50%;
   top: 50%;
   transform: translate(-50%, -50%);
-  
+
   display: block;
   z-index: 2;
 }
@@ -1486,7 +1483,6 @@ section[id] {
   width: 100%;
   height: 100%;
   display: block;
-  
 }
 
 .why-card__orbit-chip-label {
