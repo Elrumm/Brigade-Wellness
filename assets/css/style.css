@@ -236,7 +236,7 @@ section[id] {
   }
 }
 
-@media (max-width: 360px) {
+@media (max-width: 480px) {
   :root {
     --header-height: 60px;
     --container-offset: 16px;
@@ -531,9 +531,8 @@ section[id] {
   }
 }
 
-@media (max-width: 360px) {
+@media (max-width: 480px) {
   .hero__card {
-    font-size: 10.67px;
     height: 48.74em;
     border-radius: 1.5em;
   }
@@ -631,6 +630,12 @@ section[id] {
     font-size: 1.31em;
     line-height: 1.428;
     margin-top: -0.75em;
+  }
+}
+
+@media (max-width: 360px) {
+  .hero__card {
+    font-size: 10.67px;
   }
 }
 
@@ -809,10 +814,9 @@ section[id] {
   }
 }
 
-@media (max-width: 360px) {
+@media (max-width: 480px) {
   .about {
     padding: 0 16px;
-    font-size: 10.67px;
   }
 
   .about__inner {
@@ -851,6 +855,12 @@ section[id] {
 
   .about__map svg {
     width: 30.74em;
+  }
+}
+
+@media (max-width: 360px) {
+  .about {
+    font-size: 10.67px;
   }
 }
 
@@ -965,9 +975,9 @@ section[id] {
   }
 }
 
-@media (max-width: 360px) {
+@media (max-width: 480px) {
   .trust {
-    font-size: 11.5px;
+    font-size: calc(11.5px + (12.5 - 11.5) * ((100vw - 360px) / (480 - 360)));
   }
 
   .trust__title {
@@ -978,6 +988,12 @@ section[id] {
 
   .trust__card {
     margin-right: 0.5em;
+  }
+}
+
+@media (max-width: 360px) {
+  .trust {
+    font-size: 11.5px;
   }
 }
 
@@ -1325,11 +1341,7 @@ section[id] {
   }
 }
 
-@media (max-width: 360px) {
-  .solutions {
-    font-size: 12.5px;
-  }
-
+@media (max-width: 480px) {
   .solutions__btn {
     width: 3.2em;
     height: 3.2em;
@@ -1338,6 +1350,12 @@ section[id] {
   .solutions__btn img {
     width: 1.28em;
     height: 1.28em;
+  }
+}
+
+@media (max-width: 360px) {
+  .solutions {
+    font-size: 12.5px;
   }
 }
 
@@ -1568,10 +1586,12 @@ section[id] {
   }
 }
 
-@media (max-width: 360px) {
+@media (max-width: 480px) {
   .proof {
     padding: 0 16px;
-    font-size: 10.67px;
+    font-size: calc(
+      10.67px + (12.5 - 10.67) * ((100vw - 360px) / (480 - 360))
+    );
   }
 
   .proof__inner {
@@ -1655,6 +1675,12 @@ section[id] {
     width: 4.31em;
     height: 4.31em;
     margin-right: -2.156em;
+  }
+}
+
+@media (max-width: 360px) {
+  .proof {
+    font-size: 10.67px;
   }
 }
 
@@ -2226,10 +2252,9 @@ section[id] {
   }
 }
 
-@media (max-width: 360px) {
+@media (max-width: 480px) {
   .why {
     padding: 0 16px;
-    font-size: 10.67px;
   }
 
   .why__title {
@@ -2340,6 +2365,12 @@ section[id] {
     padding: 0 1.1429em;
     font-size: 1.3125em;
     line-height: 1.428;
+  }
+}
+
+@media (max-width: 360px) {
+  .why {
+    font-size: 10.67px;
   }
 }
 
@@ -2511,10 +2542,9 @@ section[id] {
   }
 }
 
-@media (max-width: 360px) {
+@media (max-width: 480px) {
   .contact {
     padding: 2.5em 1.25em 0;
-    font-size: 10.67px;
   }
 
   .contact__cta {
@@ -2581,5 +2611,11 @@ section[id] {
     line-height: 1.5;
     opacity: 0.6;
     margin-top: 1.5em;
+  }
+}
+
+@media (max-width: 360px) {
+  .contact {
+    font-size: 10.67px;
   }
 }
