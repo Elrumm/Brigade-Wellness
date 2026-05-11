@@ -1478,6 +1478,10 @@ section[id] {
   margin: 0;
 }
 
+.proof-card--small:nth-child(2) .proof-card__label {
+  max-width: 12.8em;
+}
+
 .proof-card--wide .proof-card__label {
   max-width: 17.9em;
 }
