@@ -1317,9 +1317,7 @@ section[id] {
 @media (max-width: 744px) {
   .solutions {
     font-size: calc(
-      12.5 * 1px +
-        (16 - 12.5) *
-        ((100vw - 360 * 1px) / (744 - 360))
+      12.5 * 1px + (16 - 12.5) * ((100vw - 360 * 1px) / (744 - 360))
     );
   }
 }
@@ -1497,6 +1495,154 @@ section[id] {
   width: 100%;
   height: 100%;
   display: block;
+}
+
+@media (max-width: 744px) {
+  .proof {
+    margin-top: 7.5em;
+    font-size: calc(
+      12.5 * 1px + (16 - 12.5) * ((100vw - 360 * 1px) / (744 - 360))
+    );
+  }
+
+  .proof__inner {
+    grid-template-columns: 1fr;
+    gap: 2.5em;
+  }
+
+  .proof__title {
+    padding-top: 0;
+  }
+
+  .proof__cards {
+    width: 100%;
+  }
+
+  .proof-card--small {
+    height: 13em;
+  }
+
+  .proof-card--wide {
+    height: 16em;
+  }
+
+  .proof-card__value {
+    font-size: 4.5em;
+    line-height: 1.166;
+  }
+
+  .proof-card__label {
+    font-size: 1.125em;
+    line-height: 1.555;
+  }
+
+  .proof-card--wide .proof-card__label {
+    max-width: 21em;
+  }
+
+  .proof-card__map {
+    width: 29.25em;
+    height: 17.375em;
+    top: -8.25em;
+    right: auto;
+    left: 16.625em;
+  }
+
+  .proof-card__flags li {
+    width: 4.875em;
+    height: 4.875em;
+    margin-right: -2.4375em;
+  }
+}
+
+@media (max-width: 360px) {
+  .proof {
+    padding: 0 16px;
+    font-size: 10.67px;
+  }
+
+  .proof__inner {
+    gap: 1.5em;
+  }
+
+  .proof__title {
+    font-size: 2.25em;
+    line-height: 1.333;
+  }
+
+  .proof__cards {
+    grid-template-columns: 1fr;
+    gap: 1.125em;
+  }
+
+  .proof-card {
+    padding: 1.875em;
+  }
+
+  .proof-card--small {
+    height: auto;
+  }
+
+  .proof-card--small .proof-card__label {
+    max-width: 17.06em;
+  }
+
+  .proof-card--wide {
+    grid-column: auto;
+    height: 16.125em;
+  }
+
+  .proof-card__icon {
+    width: 3.75em;
+    height: 3.75em;
+    top: 1.875em;
+    right: 1.875em;
+    border-radius: 0.75em;
+  }
+
+  .proof-card__icon img {
+    width: 1.875em;
+    height: 1.875em;
+  }
+
+  .proof-card__value {
+    font-size: 4.5em;
+    line-height: 1.083;
+  }
+
+  .proof-card__label {
+    font-size: 1.5em;
+    line-height: 1.5;
+  }
+
+  .proof-card--wide .proof-card__label {
+    max-width: 26.7em;
+  }
+
+  .proof-card__label--bottom {
+    left: 1.25em;
+    bottom: 1.25em;
+  }
+
+  .proof-card__map {
+    width: 22.25em;
+    height: 13.21em;
+    top: -5em;
+    left: 12.18em;
+    right: auto;
+  }
+
+  .proof-card__flags {
+    bottom: auto;
+    top: 1.31em;
+    right: 1.37em;
+  }
+
+  .proof-card__flags li {
+    width: 4.31em;
+    height: 4.31em;
+    margin-right: -2.156em;
+  }
 }
 
 .why {
