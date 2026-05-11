@@ -390,12 +390,7 @@ section[id] {
   margin-top: 1.5em;
   width: 7.7em;
   height: 1px;
-  overflow: hidden;
-}
-
-.hero__stat-divider img {
-  width: 100%;
-  height: auto;
+  background-color: rgba(255, 255, 255, 0.2);
 }
 
 .hero__stat-bottom {
@@ -2027,6 +2022,9 @@ section[id] {
   transform: translate(-50%, -50%);
   width: 26.7em;
   height: 26.7em;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 50%;
+  box-sizing: border-box;
   z-index: 1;
 }
 
