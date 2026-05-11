@@ -35,9 +35,12 @@ const prevBtn = document.querySelector('.solutions__btn--prev');
 const nextBtn = document.querySelector('.solutions__btn--next');
 
 if (slider && track && cards.length && prevBtn && nextBtn) {
-  let activeIndex = 1;
-  const minIndex = 1;
-  const maxIndex = cards.length - 2;
+  const minIndex = 0;
+  const maxIndex = cards.length - 1;
+  const startIndex = Array.from(cards).findIndex((card) =>
+    card.textContent.includes('Premium Brand Partnerships')
+  );
+  let activeIndex = startIndex >= 0 ? startIndex : 0;
 
   function update() {
     requestAnimationFrame(() => {
