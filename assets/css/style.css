@@ -280,9 +280,9 @@ section[id] {
   top: 0;
   left: 13%;
   width: 77.13%;
+  max-width: 80em;
   height: 100%;
   overflow: hidden;
-
   user-select: none;
 }
 
@@ -647,21 +647,23 @@ section[id] {
 .about__inner {
   display: grid;
   grid-template-columns: 39.7em 40em;
+  grid-template-areas:
+    "title body"
+    "map body";
   align-items: flex-start;
   column-gap: 4.1em;
+  row-gap: 2.43em;
   justify-content: space-between;
   width: 100%;
 }
 
 .about__map {
+  grid-area: map;
   width: 39.7em;
 }
 
-.about__map .about__title {
-  margin-bottom: 0.81em;
-}
-
 .about__body {
+  grid-area: body;
   width: 100%;
   padding-top: 0.63em;
 }
@@ -682,12 +684,19 @@ section[id] {
 }
 
 .about__title {
+  grid-area: title;
   font-family: var(--font-heading);
   font-size: 3em;
   font-weight: 600;
   line-height: 1.083;
   text-transform: uppercase;
   color: var(--color-black);
+}
+
+@media (min-width: 1600px) {
+  .about__map svg {
+    transform: translateX(14em);
+  }
 }
 
 .about__desc {
@@ -746,16 +755,15 @@ section[id] {
     display: flex;
     flex-direction: column;
     grid-template-columns: none;
+    grid-template-areas: none;
     gap: 2.5em;
     column-gap: 0;
   }
 
   .about__map {
-    display: contents;
-  }
-
-  .about__map .about__title {
-    margin-bottom: 0;
+    order: 2;
+    display: block;
+    width: 100%;
   }
 
   .about__title {
@@ -1367,6 +1375,16 @@ section[id] {
   width: 54.8em;
 }
 
+@media (min-width: 1441px) {
+  .proof__inner {
+    grid-template-columns: 33em 54.8em;
+  }
+
+  .proof__title {
+    white-space: nowrap;
+  }
+}
+
 .proof-card {
   position: relative;
   background-color: var(--color-white);
@@ -1858,7 +1876,7 @@ section[id] {
 }
 
 .why-card--collab {
-  flex: 0 0 31.4em;
+  flex: 1 1 31.4em;
   height: 27.3em;
   position: relative;
   padding-top: 4em;
@@ -1917,6 +1935,7 @@ section[id] {
   width: 52.1em;
   height: 34.7em;
   overflow: hidden;
+  z-index: 3;
 }
 
 .why-card__photo--results img {
@@ -2020,19 +2039,16 @@ section[id] {
   transform: translate(-50%, -50%);
   border-radius: 50%;
   background-color: rgba(255, 255, 255, 0.08);
-  backdrop-filter: blur(21.75px);
-  -webkit-backdrop-filter: blur(21.75px);
   z-index: 1;
 }
 
 .why-card__orbit-bottle {
   position: absolute;
-  width: 13em;
-  height: 15em;
+  width: 14em;
+  height: auto;
   left: 50%;
   top: 50%;
   transform: translate(-50%, -50%);
-
   display: block;
   z-index: 2;
 }
@@ -2117,9 +2133,7 @@ section[id] {
   .why {
     margin-top: 7.5em;
     font-size: calc(
-      10.67 * 1px +
-        (16 - 10.67) *
-        ((100vw - 360 * 1px) / (744 - 360))
+      10.67 * 1px + (16 - 10.67) * ((100vw - 360 * 1px) / (744 - 360))
     );
   }
 
@@ -2463,9 +2477,7 @@ section[id] {
   .contact {
     padding: 5em 2em 0;
     font-size: calc(
-      10.67 * 1px +
-        (16 - 10.67) *
-        ((100vw - 360 * 1px) / (744 - 360))
+      10.67 * 1px + (16 - 10.67) * ((100vw - 360 * 1px) / (744 - 360))
     );
   }
 
