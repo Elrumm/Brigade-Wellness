@@ -37,10 +37,9 @@ const nextBtn = document.querySelector('.solutions__btn--next');
 if (slider && track && cards.length && prevBtn && nextBtn) {
   const minIndex = 0;
   const maxIndex = cards.length - 1;
-  const startIndex = Array.from(cards).findIndex((card) =>
-    card.textContent.includes('Premium Brand Partnerships')
-  );
-  let activeIndex = startIndex >= 0 ? startIndex : 0;
+  const autoplayInterval = 3000;
+  let activeIndex = 1;
+  let autoplayTimer = null;
 
   function update() {
     requestAnimationFrame(() => {
@@ -77,20 +76,51 @@ if (slider && track && cards.length && prevBtn && nextBtn) {
     }
   }
 
-  prevBtn.addEventListener('click', goPrev);
-  nextBtn.addEventListener('click', goNext);
+  function autoAdvance() {
+    activeIndex = activeIndex >= maxIndex ? minIndex : activeIndex + 1;
+    update();
+  }
+
+  function startAutoplay() {
+    stopAutoplay();
+    autoplayTimer = setInterval(autoAdvance, autoplayInterval);
+  }
+
+  function stopAutoplay() {
+    if (autoplayTimer) {
+      clearInterval(autoplayTimer);
+      autoplayTimer = null;
+    }
+  }
+
+  function restartAutoplay() {
+    stopAutoplay();
+    startAutoplay();
+  }
+
+  prevBtn.addEventListener('click', () => {
+    goPrev();
+    restartAutoplay();
+  });
+  nextBtn.addEventListener('click', () => {
+    goNext();
+    restartAutoplay();
+  });
 
   prevBtn.addEventListener('touchend', (e) => {
     e.preventDefault();
     goPrev();
+    restartAutoplay();
   });
   nextBtn.addEventListener('touchend', (e) => {
     e.preventDefault();
     goNext();
+    restartAutoplay();
   });
 
   window.addEventListener('resize', update);
   update();
+  startAutoplay();
 }
 
 // Sleepy
