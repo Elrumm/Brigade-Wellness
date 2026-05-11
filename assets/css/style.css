@@ -1864,7 +1864,7 @@ section[id] {
   padding-top: 4em;
 }
 
-.why-card--collab .why-card__photo {
+.why-card__photo--collab {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -1872,7 +1872,7 @@ section[id] {
   z-index: 0;
 }
 
-.why-card--collab .why-card__photo img {
+.why-card__photo--collab img {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -1910,7 +1910,7 @@ section[id] {
   display: block;
 }
 
-.why-card--results .why-card__photo {
+.why-card__photo--results {
   position: absolute;
   left: 14em;
   top: 0;
@@ -1919,7 +1919,7 @@ section[id] {
   overflow: hidden;
 }
 
-.why-card--results .why-card__photo img {
+.why-card__photo--results img {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -2111,6 +2111,224 @@ section[id] {
   left: 50%;
   top: 85.68%;
   transform: translate(-50%, -50%);
+}
+
+@media (max-width: 744px) {
+  .why {
+    margin-top: 7.5em;
+    font-size: calc(
+      10.67 * 1px +
+        (16 - 10.67) *
+        ((100vw - 360 * 1px) / (744 - 360))
+    );
+  }
+
+  .why__title {
+    margin-bottom: 1em;
+  }
+
+  .why__row {
+    flex-direction: column;
+    gap: 1.25em;
+    margin-top: 1.25em;
+  }
+
+  .why-card {
+    height: 27.25em;
+    width: 100%;
+    flex: 0 0 auto;
+  }
+
+  /* Card 1: Expertise */
+  .why-card--expertise {
+    height: 27.25em;
+    padding-top: 4em;
+  }
+
+  .why-card__map {
+    width: 81.875em;
+    top: -4.3em;
+  }
+
+  .why-card__bottles {
+    width: 48em;
+    height: 18em;
+    bottom: 0.5em;
+  }
+
+  .why-card__heading {
+    font-size: 2.25em;
+    line-height: 1.222;
+  }
+
+  .why-card__sub {
+    font-size: 1.125em;
+    line-height: 1.555;
+  }
+
+  /* Card 2: Brands */
+  .why-card--brands {
+    height: 27.25em;
+    padding-top: 4em;
+    gap: 1.5em;
+  }
+
+  /* Card 3: Collab */
+  .why-card--collab {
+    height: 27.25em;
+    padding-top: 4em;
+  }
+
+  .why-card__photo--collab img {
+    object-position: center 30%;
+  }
+
+  /* Card 4: Results */
+  .why-card--results {
+    margin-top: 1.25em;
+    height: 27.25em;
+  }
+
+  .why-card__orbit {
+    display: none;
+  }
+
+  .why-card__photo--results {
+    left: 9em;
+    top: 0;
+    width: 40.9em;
+    height: 27.25em;
+  }
+
+  .why-card__results-content {
+    top: 8.1875em;
+    left: 2em;
+    width: 15.6em;
+    gap: 2.5em;
+  }
+
+  .why-card__bg-text {
+    width: 52.86em;
+    top: -0.5em;
+    left: -0.55em;
+  }
+}
+
+@media (max-width: 360px) {
+  .why {
+    padding: 0 16px;
+    font-size: 10.67px;
+  }
+
+  .why__title {
+    font-size: 2.25em;
+    line-height: 1.333;
+    margin-bottom: 1em;
+  }
+
+  .why__row {
+    gap: 1.125em;
+    margin-top: 1.125em;
+  }
+
+  .why-card {
+    width: 100%;
+  }
+
+  /* Card 1: Expertise */
+  .why-card--expertise {
+    height: 20.34em;
+    padding-top: 1.875em;
+  }
+
+  .why-card__heading {
+    font-size: 1.6875em;
+    line-height: 1.555;
+  }
+
+  .why-card__sub {
+    font-size: 1.3125em;
+    line-height: 1.428;
+  }
+
+  .why-card__map {
+    width: 72em;
+    top: -2.16em;
+  }
+
+  .why-card__bottles {
+    width: 34.2em;
+    height: 19em;
+    bottom: -6em;
+  }
+
+  /* Card 2: Brands */
+  .why-card--brands {
+    height: 25.3em;
+    padding-top: 1.875em;
+    gap: 2.625em;
+  }
+
+  .why-card__lines {
+    gap: 1.125em;
+  }
+
+  /* Card 3: Collab */
+  .why-card--collab {
+    height: 21.74em;
+    padding-top: 1.875em;
+  }
+
+  /* Card 4: Results */
+  .why-card--results {
+    height: 40.86em;
+    margin-top: 1.125em;
+  }
+
+  .why-card__photo--results {
+    left: -3.28em;
+    top: 16.02em;
+    width: 37.4em;
+    height: 24.83em;
+  }
+
+  .why-card__results-content {
+    top: 2.53em;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 23.34em;
+    gap: 1.5em;
+    align-items: center;
+    text-align: center;
+  }
+
+  .why-card__results-text {
+    text-align: center;
+  }
+
+  .why-card__bg-text {
+    width: 31.4em;
+    left: -0.65em;
+    top: 10.69em;
+  }
+
+  .why-card__heading--lg {
+    font-size: 1.6875em;
+    line-height: 1.555;
+  }
+
+  .why-card__sub--white {
+    font-size: 1.3125em;
+    line-height: 1.428;
+  }
+
+  .why-card__btn {
+    height: 3.4286em;
+    width: 10.5em;
+    padding: 0 1.1429em;
+    font-size: 1.3125em;
+    line-height: 1.428;
+  }
 }
 
 .contact {
