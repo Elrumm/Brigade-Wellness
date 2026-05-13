@@ -75,9 +75,9 @@ h6 {
   --font-heading: "Inter Tight", sans-serif;
   --font-body: "Archivo", sans-serif;
 
-  --container-offset: 3.625em;
+  --container-offset: 3.62em;
 
-  --header-height: 4.375em;
+  --header-height: 4.38em;
 
   --radius-hero: 1.67em;
   --radius-card: 1.5em;
@@ -431,7 +431,7 @@ section[id] {
       10.67 * 1px + (16 - 10.67) * ((100vw - 360 * 1px) / (744 - 360))
     );
     height: 53.5em;
-    border-radius: 1.667em;
+    border-radius: 1.67em;
   }
 
   .hero__heading--desktop {
@@ -449,29 +449,29 @@ section[id] {
 
   .hero__photo {
     top: 20em;
-    left: -2.375em;
-    width: 50.3125em;
+    left: -2.38em;
+    width: 50.31em;
     height: 33.5em;
     overflow: hidden;
   }
 
   .hero__content {
-    top: 2.0625em;
+    top: 2.06em;
     left: 2.5em;
     bottom: auto;
     width: auto;
-    gap: 2.0625em;
+    gap: 2.06em;
   }
 
   .hero__tagline {
     font-size: 2.25em;
     line-height: 1.222;
-    width: 8.0556em;
+    width: 8.06em;
   }
 
   .hero__btn {
     height: 3.5em;
-    width: 11.125em;
+    width: 11.12em;
     padding: 0 1.25em;
     font-size: 1em;
     line-height: 1.5;
@@ -483,10 +483,10 @@ section[id] {
   }
 
   .hero__stats {
-    top: 2.0625em;
-    right: 5.4375em;
+    top: 2.06em;
+    right: 5.44em;
     left: auto;
-    gap: 2.875em;
+    gap: 2.88em;
   }
 
   .hero__stat-row {
@@ -505,14 +505,14 @@ section[id] {
   }
 
   .hero__stat-value--brands {
-    font-size: 2.625em;
+    font-size: 2.62em;
     line-height: 1.143;
-    margin-top: 0.0952em;
+    margin-top: 0.1em;
   }
 
   .hero__stat-divider {
     margin-top: 1.5em;
-    width: 7.6875em;
+    width: 7.69em;
   }
 
   .hero__stat-bottom {
@@ -551,22 +551,22 @@ section[id] {
   }
 
   .hero__content {
-    top: 1.875em;
-    left: 1.875em;
+    top: 1.88em;
+    left: 1.88em;
     gap: 2.25em;
   }
 
   .hero__tagline {
     font-size: 2.25em;
     line-height: 1.333;
-    width: 12.0833em;
+    width: 12.08em;
   }
 
   .hero__btn {
-    height: 3.4286em;
+    height: 3.43em;
     width: 10.5em;
-    padding: 0 1.1429em;
-    font-size: 1.3125em;
+    padding: 0 1.14em;
+    font-size: 1.31em;
     line-height: 1.428;
   }
 
@@ -788,7 +788,7 @@ section[id] {
   .about__desc {
     font-size: 1.5em;
     line-height: 1.333;
-    max-width: 37.375em;
+    max-width: 37.38em;
   }
 
   .about__regions {
@@ -846,7 +846,7 @@ section[id] {
   }
 
   .about__regions-label {
-    font-size: 1.687em;
+    font-size: 1.69em;
     line-height: 1.555;
   }
 
@@ -987,7 +987,7 @@ section[id] {
   }
 
   .trust__title {
-    font-size: 2.087em;
+    font-size: 2.09em;
     line-height: 1.333;
     margin-bottom: 1em;
   }
@@ -1004,7 +1004,7 @@ section[id] {
 }
 
 .solutions {
-  margin-top: 10em;
+  margin-top: 7em;
   background-color: var(--color-dark);
   padding: 6em 0;
 }
@@ -1368,6 +1368,7 @@ section[id] {
 .proof {
   margin-top: 10em;
   padding: 0 var(--container-offset);
+  font-size: clamp(8.5px, calc(1.078vw + 0.48px), 16px);
 }
 
 .proof__inner {
@@ -1541,9 +1542,6 @@ section[id] {
 @media (max-width: 744px) {
   .proof {
     margin-top: 7.5em;
-    font-size: calc(
-      12.5 * 1px + (16 - 12.5) * ((100vw - 360 * 1px) / (744 - 360))
-    );
   }
 
   .proof__inner {
@@ -1573,7 +1571,7 @@ section[id] {
   }
 
   .proof-card__label {
-    font-size: 1.125em;
+    font-size: 1.12em;
     line-height: 1.555;
   }
 
@@ -1583,16 +1581,16 @@ section[id] {
 
   .proof-card__map {
     width: 29.25em;
-    height: 17.375em;
+    height: 17.38em;
     top: -8.25em;
     right: auto;
-    left: 16.625em;
+    left: 16.62em;
   }
 
   .proof-card__flags li {
-    width: 4.875em;
-    height: 4.875em;
-    margin-right: -2.4375em;
+    width: 4.88em;
+    height: 4.88em;
+    margin-right: -2.44em;
   }
 }
 
@@ -1613,11 +1611,11 @@ section[id] {
 
   .proof__cards {
     grid-template-columns: 1fr;
-    gap: 1.125em;
+    gap: 1.12em;
   }
 
   .proof-card {
-    padding: 1.875em;
+    padding: 1.88em;
   }
 
   .proof-card--small {
@@ -1630,20 +1628,20 @@ section[id] {
 
   .proof-card--wide {
     grid-column: auto;
-    height: 16.125em;
+    height: 16.12em;
   }
 
   .proof-card__icon {
     width: 3.75em;
     height: 3.75em;
-    top: 1.875em;
-    right: 1.875em;
+    top: 1.88em;
+    right: 1.88em;
     border-radius: 0.75em;
   }
 
   .proof-card__icon img {
-    width: 1.875em;
-    height: 1.875em;
+    width: 1.88em;
+    height: 1.88em;
   }
 
   .proof-card__value {
@@ -1682,14 +1680,11 @@ section[id] {
   .proof-card__flags li {
     width: 4.31em;
     height: 4.31em;
-    margin-right: -2.156em;
+    margin-right: -2.16em;
   }
 }
 
 @media (max-width: 360px) {
-  .proof {
-    font-size: 10.67px;
-  }
   .proof-card__label {
     font-size: 1.3em;
   }
@@ -2195,7 +2190,7 @@ section[id] {
   }
 
   .why-card__map {
-    width: 81.875em;
+    width: 81.88em;
     top: -4.3em;
   }
 
@@ -2211,7 +2206,7 @@ section[id] {
   }
 
   .why-card__sub {
-    font-size: 1.125em;
+    font-size: 1.12em;
     line-height: 1.555;
   }
 
@@ -2250,7 +2245,7 @@ section[id] {
   }
 
   .why-card__results-content {
-    top: 8.1875em;
+    top: 8.19em;
     left: 2em;
     width: 15.6em;
     gap: 2.5em;
@@ -2275,8 +2270,8 @@ section[id] {
   }
 
   .why__row {
-    gap: 1.125em;
-    margin-top: 1.125em;
+    gap: 1.12em;
+    margin-top: 1.12em;
   }
 
   .why-card {
@@ -2286,16 +2281,16 @@ section[id] {
   /* Card 1: Expertise */
   .why-card--expertise {
     height: 20.34em;
-    padding-top: 1.875em;
+    padding-top: 1.88em;
   }
 
   .why-card__heading {
-    font-size: 1.6875em;
+    font-size: 1.69em;
     line-height: 1.555;
   }
 
   .why-card__sub {
-    font-size: 1.3125em;
+    font-size: 1.31em;
     line-height: 1.428;
   }
 
@@ -2313,24 +2308,24 @@ section[id] {
   /* Card 2: Brands */
   .why-card--brands {
     height: 25.3em;
-    padding-top: 1.875em;
-    gap: 2.625em;
+    padding-top: 1.88em;
+    gap: 2.62em;
   }
 
   .why-card__lines {
-    gap: 1.125em;
+    gap: 1.12em;
   }
 
   /* Card 3: Collab */
   .why-card--collab {
     height: 21.74em;
-    padding-top: 1.875em;
+    padding-top: 1.88em;
   }
 
   /* Card 4: Results */
   .why-card--results {
     height: 40.86em;
-    margin-top: 1.125em;
+    margin-top: 1.12em;
   }
 
   .why-card__photo--results {
@@ -2361,20 +2356,20 @@ section[id] {
   }
 
   .why-card__heading--lg {
-    font-size: 1.6875em;
+    font-size: 1.69em;
     line-height: 1.555;
   }
 
   .why-card__sub--white {
-    font-size: 1.3125em;
+    font-size: 1.31em;
     line-height: 1.428;
   }
 
   .why-card__btn {
-    height: 3.4286em;
+    height: 3.43em;
     width: 10.5em;
-    padding: 0 1.1429em;
-    font-size: 1.3125em;
+    padding: 0 1.14em;
+    font-size: 1.31em;
     line-height: 1.428;
   }
 }
@@ -2438,8 +2433,8 @@ section[id] {
 }
 
 .contact__email-icon {
-  width: 3.1875em;
-  height: 3.1875em;
+  width: 3.19em;
+  height: 3.19em;
   display: block;
 }
 
@@ -2522,7 +2517,7 @@ section[id] {
   }
 
   .contact__cta {
-    max-width: 37.375em;
+    max-width: 37.38em;
     gap: 2em;
   }
 
@@ -2543,12 +2538,12 @@ section[id] {
   }
 
   .footer__nav-link {
-    font-size: 0.875em;
+    font-size: 0.88em;
     line-height: 1.428;
   }
 
   .footer__copy {
-    font-size: 0.8333em;
+    font-size: 0.83em;
     line-height: 1.5;
   }
 }
@@ -2563,7 +2558,7 @@ section[id] {
   }
 
   .contact__tagline {
-    font-size: 1.3125em;
+    font-size: 1.31em;
     line-height: 1.428;
   }
 
@@ -2591,7 +2586,7 @@ section[id] {
     height: 3.5em;
     width: 10.5em;
     padding: 0 1.5em;
-    font-size: 1.3125em;
+    font-size: 1.31em;
     line-height: 1.428;
   }
 
@@ -2606,19 +2601,19 @@ section[id] {
     grid-template-rows: auto auto;
     grid-auto-flow: column;
     column-gap: 2.06em;
-    row-gap: 1.875em;
+    row-gap: 1.88em;
     justify-content: start;
     justify-self: start;
     width: auto;
   }
 
   .footer__nav-link {
-    font-size: 1.125em;
+    font-size: 1.12em;
     line-height: 1.5;
   }
 
   .footer__copy {
-    font-size: 1.125em;
+    font-size: 1.12em;
     line-height: 1.5;
     opacity: 0.6;
     margin-top: 1.5em;
