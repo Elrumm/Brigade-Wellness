@@ -613,7 +613,6 @@ section[id] {
   .hero__stat-value--brands {
     font-size: 2.25em;
     line-height: 1.333;
-
   }
 
   .hero__stat-bottom {
@@ -1456,18 +1455,6 @@ section[id] {
     transform 0.5s ease;
   transition-delay: var(--proof-value-delay, 0.15s);
   margin: 0;
-}
-
-.proof-card__value--delay-1 {
-  --proof-value-delay: 0s;
-}
-
-.proof-card__value--delay-2 {
-  --proof-value-delay: 0.18s;
-}
-
-.proof-card__value--delay-3 {
-  --proof-value-delay: 0.36s;
 }
 
 .proof-card__value.is-sleeping {
