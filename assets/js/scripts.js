@@ -1,38 +1,41 @@
 // Map interaction
-const countries = document.querySelectorAll('.about__country');
-const mapPaths = document.querySelectorAll('.map__country');
-const countriesList = document.querySelector('.about__countries');
+const countries = document.querySelectorAll(".about__country");
+const mapPaths = document.querySelectorAll(".map__country");
+const countriesList = document.querySelector(".about__countries");
 
 function setActiveCountry(id) {
   mapPaths.forEach((path) => {
-    path.classList.toggle('map__country--active', path.id === id);
+    path.classList.toggle("map__country--active", path.id === id);
   });
 
   countries.forEach((country) => {
-    country.classList.toggle('about__country--active', country.dataset.country === id);
+    country.classList.toggle(
+      "about__country--active",
+      country.dataset.country === id,
+    );
   });
 }
 
 countries.forEach((country) => {
-  country.addEventListener('mouseenter', () => {
+  country.addEventListener("mouseenter", () => {
     setActiveCountry(country.dataset.country);
   });
 
-  country.addEventListener('click', () => {
+  country.addEventListener("click", () => {
     setActiveCountry(country.dataset.country);
   });
 });
 
-countriesList.addEventListener('mouseleave', () => {
-  setActiveCountry('KZ');
+countriesList.addEventListener("mouseleave", () => {
+  setActiveCountry("KZ");
 });
 
 // Slider
-const slider = document.querySelector('.solutions__slider');
-const track = document.querySelector('.solutions__track');
-const cards = track ? track.querySelectorAll('.sol-card') : [];
-const prevBtn = document.querySelector('.solutions__btn--prev');
-const nextBtn = document.querySelector('.solutions__btn--next');
+const slider = document.querySelector(".solutions__slider");
+const track = document.querySelector(".solutions__track");
+const cards = track ? track.querySelectorAll(".sol-card") : [];
+const prevBtn = document.querySelector(".solutions__btn--prev");
+const nextBtn = document.querySelector(".solutions__btn--next");
 
 if (slider && track && cards.length && prevBtn && nextBtn) {
   const minIndex = 0;
@@ -44,7 +47,8 @@ if (slider && track && cards.length && prevBtn && nextBtn) {
   function update() {
     requestAnimationFrame(() => {
       const trackStyles = window.getComputedStyle(track);
-      const gap = parseFloat(trackStyles.columnGap) || parseFloat(trackStyles.gap) || 0;
+      const gap =
+        parseFloat(trackStyles.columnGap) || parseFloat(trackStyles.gap) || 0;
 
       let activeCenter = 0;
       for (let i = 0; i < activeIndex; i += 1) {
@@ -98,27 +102,27 @@ if (slider && track && cards.length && prevBtn && nextBtn) {
     startAutoplay();
   }
 
-  prevBtn.addEventListener('click', () => {
+  prevBtn.addEventListener("click", () => {
     goPrev();
     restartAutoplay();
   });
-  nextBtn.addEventListener('click', () => {
+  nextBtn.addEventListener("click", () => {
     goNext();
     restartAutoplay();
   });
 
-  prevBtn.addEventListener('touchend', (e) => {
+  prevBtn.addEventListener("touchend", (e) => {
     e.preventDefault();
     goPrev();
     restartAutoplay();
   });
-  nextBtn.addEventListener('touchend', (e) => {
+  nextBtn.addEventListener("touchend", (e) => {
     e.preventDefault();
     goNext();
     restartAutoplay();
   });
 
-  window.addEventListener('resize', update);
+  window.addEventListener("resize", update);
   update();
   startAutoplay();
 }
@@ -134,15 +138,16 @@ let observer = new IntersectionObserver(
       }
     });
   },
-  { threshold: [0, 0.5] }
+  { threshold: [0, 0.5] },
 );
 
 document.querySelectorAll(".sleepy").forEach((el) => {
+  el.classList.add("is-sleeping");
   observer.observe(el);
 });
 
 // Current year
-const yearEl = document.getElementById('current-year');
+const yearEl = document.getElementById("current-year");
 if (yearEl) {
   yearEl.textContent = new Date().getFullYear();
 }
