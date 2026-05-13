@@ -1482,7 +1482,6 @@ section[id] {
 
 .proof-card__label--bottom {
   position: absolute;
-  left: 2em;
   bottom: 2em;
   max-width: 27.8em;
 }
@@ -1646,7 +1645,6 @@ section[id] {
   }
 
   .proof-card__label--bottom {
-    left: 1.25em;
     bottom: 1.25em;
   }
 
