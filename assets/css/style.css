@@ -948,14 +948,9 @@ section[id] {
   height: 4.5em;
 }
 
-.trust__logo--lex {
-  width: 13em;
-  height: 3.8em;
-}
-
-.trust__logo--now {
-  width: 11em;
-  height: 9em;
+.trust__logo--momentous {
+  width: 12.5em;
+  height: 5.1em;
 }
 
 @keyframes trust-scroll {
@@ -1821,7 +1816,7 @@ section[id] {
     transform: translateX(0);
   }
   to {
-    transform: translateX(calc((-13.7em - 0.5em) * 5));
+    transform: translateX(calc((-13.7em - 0.5em) * 4));
   }
 }
 
@@ -1878,13 +1873,9 @@ section[id] {
   width: 7.2em;
   height: 2.8em;
 }
-.why-card__logo--lex {
-  width: 9.3em;
-  height: 2.67em;
-}
-.why-card__logo--now {
+.why-card__logo--momentous {
   width: 8em;
-  height: 2.6em;
+  height: 4.1em;
 }
 
 .why-card--collab {
