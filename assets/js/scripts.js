@@ -40,7 +40,7 @@ const nextBtn = document.querySelector(".solutions__btn--next");
 if (slider && track && cards.length && prevBtn && nextBtn) {
   const minIndex = 0;
   const maxIndex = cards.length - 1;
-  const autoplayInterval = 6000;
+  const autoplayInterval = 6500;
   let activeIndex = 1;
   let autoplayTimer = null;
 
